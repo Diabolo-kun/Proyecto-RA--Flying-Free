@@ -1,0 +1,28 @@
+Flying Free · Parque 360
+
+Presentación con Meta Quest 3 desde Windows
+
+1. Instala Meta Horizon Link con MetaHorizonLinkSetup.exe, en la carpeta del Sprint 3a, e inicia sesión.
+2. En el programa de Meta, abre Ajustes > General y establece Meta Horizon Link como entorno de ejecución OpenXR activo.
+3. Conecta las Quest 3 mediante un cable USB 3 de datos y abre Quest Link desde las gafas. También puedes usar Air Link.
+4. Una vez dentro de Quest Link, ejecuta Flying Free.exe desde la carpeta Flying_Free_PCVR. También puedes abrir Menu_Principal.unity y pulsar Play en Unity.
+
+Menú. Mira alrededor girando la cabeza. Apunta a uno de los dos portales con cualquier mando y aprieta el gatillo. Un avión de papel pasa primero y la vista avanza detrás. El menú, el parque y el visor están integrados en Menu_Principal.unity.
+Parque. Muévete con la palanca izquierda y gira por pasos con la derecha. Pulsa B o Y para volver al menú.
+Vídeo 360°. Mira alrededor con las gafas. A o X pausa, continúa o repite. B o Y vuelve al menú.
+El visor reproduce la película a 7168 × 3584 y 24 fotogramas por segundo. La textura de vídeo conserva esa misma resolución.
+El cartel del menú y los paneles muestran los mandos cuando Quest Link está activo.
+
+Uso en el ordenador con teclado y ratón
+
+1. Añade esta carpeta a Unity Hub y ábrela con Unity 6000.6.3f1.
+2. Abre Assets/FlyingFreeMenu/Menu_Principal.unity y pulsa Play.
+3. Haz clic en un portal o usa las flechas y Enter. Arrastra con el botón derecho para mirar alrededor antes de elegir.
+
+Explorar el parque te lleva al paseo del parque. Usa WASD o las flechas para caminar. Haz clic en Game para mirar con el ratón y pulsa Esc para soltarlo. Tab vuelve al menú.
+
+Ver vídeo 360° abre el visor. Arrastra con el ratón o usa las flechas para mirar alrededor. Espacio pausa o reanuda y Esc vuelve al menú.
+
+El jugador aparece en el paseo central, cerca del estanque. La cámara principal está a la altura de sus ojos. Hay colisiones en el césped, el paseo, las zonas de picnic, el asfalto y las aceras. Los peatones, los peces y el tráfico se mueven al entrar en Play.
+
+Para grabar, abre Flying Free > Abrir Recorder 360. El ajuste de Unity Recorder ya incluye Movie, 360 View, MainCamera, mono, MP4 y 4096 × 2048. La grabación se guarda en la carpeta Recordings del proyecto.
