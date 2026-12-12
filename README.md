@@ -1,5 +1,9 @@
 # Proyecto-RA--Flying-Free
 
+## Sprint 4 · Flying Free VR
+
+El proyecto está en [FlyingFree](FlyingFree). Clona la rama `Sprint4` con Git LFS instalado y abre esa carpeta desde Unity Hub con Unity **6000.6.3f1**. La escena de juego es `Assets/FlyingFreeVuelo/Vuelo_Principal.unity`.
+
 ## Sprint 2b: colisiones e interacciones (tarea 4)
 
 Encuadre compacto alrededor del logo, globos que ascienden paralelos al plano de la marca, detección de impactos rápidos, explosión completa, contacto con pájaros y protección contra colisiones duplicadas. Integrado en `GameRA` con las tareas 3 y 5 de `Sprint2`, comprobador desde Unity y pruebas conjuntas de colisiones, pájaros y partida. [Guía de apertura, integración y resultados](doc/Sprint2b_Colisiones/LEEME.md).

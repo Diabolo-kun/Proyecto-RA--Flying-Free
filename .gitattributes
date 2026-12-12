@@ -3,3 +3,5 @@
 Unity/FlyingFree/Assets/TrailerAR/Video/Flying_Free_Video.mp4 filter=lfs diff=lfs merge=lfs -text
 Unity/Parque_FlyingFree_360_Unity/Assets/StreamingAssets/*.mp4 filter=lfs diff=lfs merge=lfs -text
 Unity/Parque_FlyingFree_360_Unity/Assets/FlyingFreeMap/Arte/Vida_del_parque.anim filter=lfs diff=lfs merge=lfs -text
+FlyingFree/Assets/StreamingAssets/*.mp4 filter=lfs diff=lfs merge=lfs -text
+FlyingFree/Assets/FlyingFreeMap/Arte/Vida_del_parque.anim filter=lfs diff=lfs merge=lfs -text
